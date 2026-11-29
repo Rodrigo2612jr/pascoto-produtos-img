@@ -383,7 +383,7 @@
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/araruta-250g-100g",
       "in_stock": true,
       "available": true,
-      "_price_per_kg": 3.56
+      "_price_per_kg": 3.96
     },
     {
       "id": 135,
@@ -511,6 +511,16 @@
       "price": 1.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/polvilho_azedo_100g_393_1_c0a183433c1433a2e84768e1d35e6c13.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/polvilho-azedo-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.0
+    },
+    {
+      "id": 511,
+      "name": "AVEIA LAMINADA ( 100g )",
+      "price": 1.2,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/aveia_laminada_100g_511_1_827294e0c7a20ada950a21aec50d2a2e.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/aveia-laminada-100g",
       "in_stock": true,
       "available": true,
       "_price_per_kg": 12.0
@@ -844,7 +854,7 @@
       "price": 52.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/extrato_de_propolis_verde_alecrim_abv_25_30ml_und_205_1_ce732250b38093c5a1e80e09d75b1930.jpg",
       "url": "https://www.emporiopascoto.com.br/11-apicultura/extrato-de-propolis-verde-alecrim-abv-25-30ml-und",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -1409,7 +1419,7 @@
     },
     {
       "id": 441,
-      "name": "FARINHA DE LINHACA DOURADA",
+      "name": "FARINHA DE LINHACA DOURADA ( 100g )",
       "price": 2.35,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_linhaca_dourada_100g_441_1_b5092076bd903a44d308c291fb009b18.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-linhaca-dourada-100g",
@@ -3236,7 +3246,7 @@
     },
     {
       "id": 441,
-      "name": "FARINHA DE LINHACA DOURADA",
+      "name": "FARINHA DE LINHACA DOURADA ( 100g )",
       "price": 2.35,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_linhaca_dourada_100g_441_1_b5092076bd903a44d308c291fb009b18.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-linhaca-dourada-100g",
