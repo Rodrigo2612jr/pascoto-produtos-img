@@ -235,7 +235,7 @@
     "auto_sync": "github-actions",
     "precos_ok": "so itens sem preco/goji errado removidos; graneis preservados",
     "itens": 395,
-    "indisponiveis": 5,
+    "indisponiveis": 22,
     "bestsellers_fonte": "relatorio Produtos mais vendidos do admin Tray, 01/04 a 30/09/2026, por quantidade (atualizado 03/09/2026)"
   },
   "weekly_offers": [
@@ -774,7 +774,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_dourado_acafrao_e_gengibre_und_1459_1_3d656d2b230caa045aadc45d231023e1.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-dourado-acafrao-e-gengibre",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1491,
@@ -783,7 +783,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_mel_propolis_e_gengibre_und_1491_1_98026f02054accec17906940a9ef1732.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-mel-propolis-e-gengibre",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 153,
@@ -1244,7 +1244,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_cafe_da_manha_und_1463_1_756fb63debdd875727017a5f6adfb7c2.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-cafe-da-manha",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1467,
@@ -1253,7 +1253,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_granola_caseira_und_1467_1_9b4b480a4acd78055ff702134dcab238.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-granola-caseira",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1471,
@@ -1262,7 +1262,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chia_e_linhaca_em_dobro_und_1471_1_deaf14d7e6e11f67ea6ed92c4f9de667.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chia-e-linhaca-em-dobro",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1489,
@@ -1271,7 +1271,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_mel_e_chia_und_1489_1_89c48bf30cf952bb8af3d2b5c61212c4.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-mel-e-chia",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 15,
@@ -1660,7 +1660,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_snack_und_1477_1_e14cb9eea206e7b0d7f4d1bc5284bdb6.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-snack",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1479,
@@ -1669,7 +1669,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chips_do_escritorio_und_1479_1_f37c1f6033de0498d76984830be23092.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chips-do-escritorio",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1493,
@@ -1678,7 +1678,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chips_em_dobro_und_1493_1_8b2393df5e4a51490e81abe6ea773ad4.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chips-em-dobro",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 171,
@@ -2401,7 +2401,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_granola_caseira_und_1467_1_9b4b480a4acd78055ff702134dcab238.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-granola-caseira",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 147,
@@ -2419,7 +2419,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chips_do_escritorio_und_1479_1_f37c1f6033de0498d76984830be23092.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chips-do-escritorio",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 149,
@@ -2437,7 +2437,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chips_em_dobro_und_1493_1_8b2393df5e4a51490e81abe6ea773ad4.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chips-em-dobro",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 151,
@@ -3170,7 +3170,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_dourado_acafrao_e_gengibre_und_1459_1_3d656d2b230caa045aadc45d231023e1.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-dourado-acafrao-e-gengibre",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1471,
@@ -3179,7 +3179,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_chia_e_linhaca_em_dobro_und_1471_1_deaf14d7e6e11f67ea6ed92c4f9de667.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-chia-e-linhaca-em-dobro",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1489,
@@ -3188,7 +3188,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_mel_e_chia_und_1489_1_89c48bf30cf952bb8af3d2b5c61212c4.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-mel-e-chia",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 1491,
@@ -3197,7 +3197,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_mel_propolis_e_gengibre_und_1491_1_98026f02054accec17906940a9ef1732.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-mel-propolis-e-gengibre",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 387,
@@ -3487,7 +3487,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kit_confeitaria_sem_acucar_und_1485_1_c51869e0facaa304742ae4ab41358156.jpg",
       "url": "https://www.emporiopascoto.com.br/20-kits-e-combos/kit-confeitaria-sem-acucar",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 315,
