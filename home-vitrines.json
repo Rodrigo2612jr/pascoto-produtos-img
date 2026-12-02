@@ -234,8 +234,8 @@
     "atualizado_imagens": "2026-06-09 (imagens atuais da Tray)",
     "auto_sync": "github-actions",
     "precos_ok": "so itens sem preco/goji errado removidos; graneis preservados",
-    "itens": 395,
-    "indisponiveis": 22,
+    "itens": 378,
+    "indisponiveis": 5,
     "bestsellers_fonte": "relatorio Produtos mais vendidos do admin Tray, 01/04 a 30/09/2026, por quantidade (atualizado 03/09/2026)"
   },
   "weekly_offers": [
@@ -1878,7 +1878,7 @@
     {
       "id": 161,
       "name": "FIGO TURCO SECO ( 100g )",
-      "price": 13.5,
+      "price": 9.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/figo_turco_seco_100g_161_1_1c8cdb1063a51d3d47437fc1d041d45d.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/figo-turco-seco-100g",
       "available": true
@@ -2152,7 +2152,7 @@
     {
       "id": 161,
       "name": "FIGO TURCO SECO ( 100g )",
-      "price": 13.5,
+      "price": 9.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/figo_turco_seco_100g_161_1_1c8cdb1063a51d3d47437fc1d041d45d.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/figo-turco-seco-100g",
       "available": true
