@@ -416,6 +416,16 @@
       "_price_per_kg": 7.5
     },
     {
+      "id": 59,
+      "name": "MILHO DE PIPOCA ( 100gr )",
+      "price": 0.78,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/milho_de_pipoca_100gr_59_1_21b22c79c81efd87c2e90d3c94b74259.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/milho-de-pipoca-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 7.8
+    },
+    {
       "id": 1043,
       "name": "MOLHO DE TOMATE TRADICIONAL QUERO 300G ( UND )",
       "price": 2.5,
@@ -566,6 +576,16 @@
       "_price_per_kg": 13.33
     },
     {
+      "id": 113,
+      "name": "ARROZ INTEGRAL AGULHA BRANCO ( 100gr )",
+      "price": 1.35,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/arroz_integral_agulha_branco_100gr_113_1_195e103b9ec32014365aab28ae2b4f33.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/arroz-integral-agulha-branco-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 13.5
+    },
+    {
       "id": 1239,
       "name": "TAPIOCA DELICIA DO NORDESTE 500G ( UND )",
       "price": 6.9,
@@ -624,6 +644,16 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 17.9
+    },
+    {
+      "id": 601,
+      "name": "TEMPERO BAIANO PO ( 100g )",
+      "price": 1.8,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/tempero_baiano_po_100g_601_1_ee7312108b5a74f72f990d3f6edef947.jpg",
+      "url": "https://www.emporiopascoto.com.br/17-temperos/tempero-baiano-po-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 18.0
     },
     {
       "id": 781,
@@ -778,7 +808,7 @@
     },
     {
       "id": 155,
-      "name": "GENGIBRE EM CUBOS",
+      "name": "GENGIBRE EM CUBOS ( 100g )",
       "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gengibre_em_cubos_100g_155_1_189319ffad803337c04eb45058647c13.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/gengibre-em-cubos-100g",
@@ -1221,11 +1251,11 @@
     },
     {
       "id": 15,
-      "name": "NOZES COM CASCA",
+      "name": "NOZES COM CASCA ( 100gr )",
       "price": 5.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_com_casca_100gr_15_1_66069281c6fdae7dbfcd0237a4acf18f.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-com-casca",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1338,7 +1368,7 @@
     },
     {
       "id": 41,
-      "name": "AMENDOA CRUA",
+      "name": "AMENDOA CRUA ( 100gr )",
       "price": 11.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_crua_100gr_41_1_8de66fc68aa174fec721d46d5acf54a9.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-crua",
@@ -1459,7 +1489,7 @@
       "price": 4.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chia_premium_100g_547_1_44c05f7e6a5abf8e1ddee27a8309996c.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/chia-premium-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1655,11 +1685,11 @@
     },
     {
       "id": 337,
-      "name": "CHIPS DE MANDIOCA",
+      "name": "CHIPS DE MANDIOCA ( 100g )",
       "price": 11.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_mandioca_100g_337_1_f7bff24a244d5bda4aaf039d23b37e23.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-mandioca-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2351,7 +2381,7 @@
     },
     {
       "id": 155,
-      "name": "GENGIBRE EM CUBOS",
+      "name": "GENGIBRE EM CUBOS ( 100g )",
       "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gengibre_em_cubos_100g_155_1_189319ffad803337c04eb45058647c13.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/gengibre-em-cubos-100g",
@@ -2549,11 +2579,11 @@
     },
     {
       "id": 337,
-      "name": "CHIPS DE MANDIOCA",
+      "name": "CHIPS DE MANDIOCA ( 100g )",
       "price": 11.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_mandioca_100g_337_1_f7bff24a244d5bda4aaf039d23b37e23.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-mandioca-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2729,7 +2759,7 @@
     },
     {
       "id": 59,
-      "name": "MILHO DE PIPOCA",
+      "name": "MILHO DE PIPOCA ( 100gr )",
       "price": 0.78,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/milho_de_pipoca_100gr_59_1_21b22c79c81efd87c2e90d3c94b74259.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/milho-de-pipoca-100gr",
@@ -2938,7 +2968,7 @@
     },
     {
       "id": 397,
-      "name": "CHA DE MELISSA",
+      "name": "MELISSA ( 100g )",
       "price": 7.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/melissa_100g_397_1_bc4768a8ba1e1b39e223ca121ebd0d4f.jpg",
       "url": "https://www.emporiopascoto.com.br/14-ervas/melissa-100g",
@@ -3066,7 +3096,7 @@
     },
     {
       "id": 401,
-      "name": "CHA DE HIBISCO FLOR",
+      "name": "HIBISCO FLOR ( 100g )",
       "price": 4.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/hibisco_flor_100g_401_1_4149a18fc8234c0972750c7c18ba3c07.jpg",
       "url": "https://www.emporiopascoto.com.br/14-ervas/hibisco-flor-100g",
@@ -3084,7 +3114,7 @@
     },
     {
       "id": 431,
-      "name": "FARINHA DE MARACUJA",
+      "name": "FARINHA DE MARACUJA ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_maracuja_100g_431_1_a4edc8895fe6e38d55ac95159804d2f4.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-maracuja-100g",
@@ -3241,7 +3271,7 @@
       "price": 4.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chia_premium_100g_547_1_44c05f7e6a5abf8e1ddee27a8309996c.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/chia-premium-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
