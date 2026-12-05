@@ -446,6 +446,26 @@
       "_price_per_kg": 8.9
     },
     {
+      "id": 409,
+      "name": "FUBA MIMOSO ( 100g )",
+      "price": 0.95,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/fuba_mimoso_100g_409_1_a91179edbf57af858d1f8b4243dff84b.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/fuba-mimoso-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 9.5
+    },
+    {
+      "id": 383,
+      "name": "TRIGO PARA KIBE ( 100g )",
+      "price": 0.99,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/trigo_para_kibe_100g_383_1_438e45e3f4194a4e37b069a04ba5072e.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/trigo-para-kibe-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 9.9
+    },
+    {
       "id": 465,
       "name": "FARINHA DE AVEIA ( 100g )",
       "price": 0.99,
@@ -521,6 +541,16 @@
       "price": 1.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/polvilho_azedo_100g_393_1_c0a183433c1433a2e84768e1d35e6c13.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/polvilho-azedo-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.0
+    },
+    {
+      "id": 403,
+      "name": "GOMA DO NORTE OLINDA ( 100g )",
+      "price": 1.2,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/goma_do_norte_olinda_100g_403_1_400488295f9f61718ee8707678cf4c9b.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/goma-do-norte-olinda-100g",
       "in_stock": true,
       "available": true,
       "_price_per_kg": 12.0
@@ -1597,7 +1627,7 @@
       "price": 11.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/proteina_de_ervilha_concentrada_100g_847_1_0cf60e85e875a05cc572fd2fdfcfe533.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/proteina-de-ervilha-concentrada-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -2448,7 +2478,7 @@
       "price": 24.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/blue_berry_100g_169_1_7087020f8b8a60054f4a822084a403ab.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/blue-berry-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -2457,7 +2487,7 @@
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -2489,11 +2519,11 @@
     },
     {
       "id": 181,
-      "name": "TAMARA LARGE JUMBO",
+      "name": "TAMARA LARGE JUMBO ( 100g )",
       "price": 8.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/tamara_large_jumbo_100g_181_1_f5eccf3f087abdf2985919bd42aeb63a.png",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/tamara-large-jumbo-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2977,7 +3007,7 @@
     },
     {
       "id": 481,
-      "name": "CHA DE ERVA CIDREIRA",
+      "name": "ERVA CIDREIRA ( 100g )",
       "price": 4.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/erva_cidreira_100g_481_1_f9340b42900a1d259f0830d06a20a742.jpg",
       "url": "https://www.emporiopascoto.com.br/14-ervas/erva-cidreira-100g",
@@ -3172,7 +3202,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_banana_verde_100g_463_1_d52d7593c5cd176c27c49f7ac019011e.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-banana-verde-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
