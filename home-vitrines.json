@@ -521,7 +521,7 @@
       "price": 1.19,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_preto_100gr_77_1_19a866e991ade437872fd77246eaf051.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/feijao-preto-100gr",
-      "in_stock": true,
+      "in_stock": false,
       "available": true,
       "_price_per_kg": 11.9
     },
@@ -2487,7 +2487,7 @@
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
