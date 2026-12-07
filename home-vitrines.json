@@ -1282,7 +1282,7 @@
     {
       "id": 15,
       "name": "NOZES COM CASCA ( 100gr )",
-      "price": 5.8,
+      "price": 4.64,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_com_casca_100gr_15_1_66069281c6fdae7dbfcd0237a4acf18f.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-com-casca",
       "in_stock": true,
@@ -3229,7 +3229,7 @@
       "price": 1.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farelo_de_aveia_100g_475_1_58b87256397a228dc3e4ab2f64e8cb26.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farelo-de-aveia-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
