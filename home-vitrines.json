@@ -466,31 +466,11 @@
       "_price_per_kg": 9.9
     },
     {
-      "id": 465,
-      "name": "FARINHA DE AVEIA ( 100g )",
-      "price": 1.2,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_aveia_100g_465_1_29a64203450428c9b1d39da73445c75c.jpg",
-      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-aveia-100g",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 9.9
-    },
-    {
       "id": 49,
       "name": "SOJA GRAO ( 100gr )",
       "price": 0.99,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/soja_grao_100gr_49_1_af9a93575188323e17295e33b345cf16.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/soja-grao-100gr",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 9.9
-    },
-    {
-      "id": 513,
-      "name": "AVEIA FLOCOS ( 100g )",
-      "price": 1.2,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/aveia_flocos_100g_513_1_500c96acb66f3c229c773fe3c57827d0.jpg",
-      "url": "https://www.emporiopascoto.com.br/15-farinaceos/aveia-flocos-100g",
       "in_stock": true,
       "available": true,
       "_price_per_kg": 9.9
@@ -503,7 +483,7 @@
       "url": "https://www.emporiopascoto.com.br/7-graos/feijao-fradinho-100gr",
       "in_stock": true,
       "available": true,
-      "_price_per_kg": 9.9
+      "_price_per_kg": 10.9
     },
     {
       "id": 1015,
@@ -514,16 +494,6 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 11.6
-    },
-    {
-      "id": 77,
-      "name": "FEIJAO PRETO ( 100gr )",
-      "price": 1.29,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_preto_100gr_77_1_19a866e991ade437872fd77246eaf051.jpg",
-      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-preto-100gr",
-      "in_stock": false,
-      "available": true,
-      "_price_per_kg": 11.9
     },
     {
       "id": 1333,
@@ -556,6 +526,16 @@
       "_price_per_kg": 12.0
     },
     {
+      "id": 465,
+      "name": "FARINHA DE AVEIA ( 100g )",
+      "price": 1.2,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_aveia_100g_465_1_29a64203450428c9b1d39da73445c75c.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-aveia-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.0
+    },
+    {
       "id": 511,
       "name": "AVEIA LAMINADA ( 100g )",
       "price": 1.2,
@@ -566,6 +546,26 @@
       "_price_per_kg": 12.0
     },
     {
+      "id": 513,
+      "name": "AVEIA FLOCOS ( 100g )",
+      "price": 1.2,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/aveia_flocos_100g_513_1_500c96acb66f3c229c773fe3c57827d0.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/aveia-flocos-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.0
+    },
+    {
+      "id": 113,
+      "name": "ARROZ INTEGRAL AGULHA BRANCO ( 100gr )",
+      "price": 1.25,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/arroz_integral_agulha_branco_100gr_113_1_195e103b9ec32014365aab28ae2b4f33.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/arroz-integral-agulha-branco-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.5
+    },
+    {
       "id": 1337,
       "name": "FARINHA DE MILHO PIRA 1KG ( UND )",
       "price": 12.5,
@@ -574,6 +574,16 @@
       "in_stock": true,
       "available": true,
       "_price_per_kg": 12.5
+    },
+    {
+      "id": 77,
+      "name": "FEIJAO PRETO ( 100gr )",
+      "price": 1.29,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_preto_100gr_77_1_19a866e991ade437872fd77246eaf051.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-preto-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.9
     },
     {
       "id": 1335,
@@ -604,16 +614,6 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 13.33
-    },
-    {
-      "id": 113,
-      "name": "ARROZ INTEGRAL AGULHA BRANCO ( 100gr )",
-      "price": 1.25,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/arroz_integral_agulha_branco_100gr_113_1_195e103b9ec32014365aab28ae2b4f33.jpg",
-      "url": "https://www.emporiopascoto.com.br/7-graos/arroz-integral-agulha-branco-100gr",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 13.5
     },
     {
       "id": 1239,
@@ -666,26 +666,6 @@
       "_price_per_kg": 16.5
     },
     {
-      "id": 121,
-      "name": "FEIJAO RAJADO ( 100gr )",
-      "price": 2.19,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_rajado_100gr_121_1_61d012ea38e37107ca79813d669daffb.jpg",
-      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-rajado-100gr",
-      "in_stock": false,
-      "available": true,
-      "_price_per_kg": 17.9
-    },
-    {
-      "id": 601,
-      "name": "TEMPERO BAIANO PO ( 100g )",
-      "price": 2.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/tempero_baiano_po_100g_601_1_ee7312108b5a74f72f990d3f6edef947.jpg",
-      "url": "https://www.emporiopascoto.com.br/17-temperos/tempero-baiano-po-100g",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 18.0
-    },
-    {
       "id": 781,
       "name": "XEREM DE AMENDOIM ( 100g )",
       "price": 1.8,
@@ -734,6 +714,16 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 19.0
+    },
+    {
+      "id": 73,
+      "name": "FEIJAO ROXAO ( 100gr )",
+      "price": 1.99,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_roxao_100gr_73_1_50292543ccc7c2101705e0c23b70b4cf.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-roxao-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 19.9
     }
   ],
   "imunidade": [
@@ -1186,7 +1176,7 @@
       "price": 12.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_torrada_s_sal_100gr_1_1_2d22ea9aae5caa5fd1b20e911d58a944.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-torrada-s-sal-100gr",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2820,7 +2810,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_9b6f656418a8d64ecd3cda283144d18b.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -3229,7 +3219,7 @@
       "price": 1.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farelo_de_aveia_100g_475_1_58b87256397a228dc3e4ab2f64e8cb26.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farelo-de-aveia-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -3492,7 +3482,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_9b6f656418a8d64ecd3cda283144d18b.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     }
   ]
