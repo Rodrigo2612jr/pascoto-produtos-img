@@ -1172,11 +1172,11 @@
   "cafe_fit": [
     {
       "id": 1,
-      "name": "AMENDOA TORRADA S/ SAL",
+      "name": "AMENDOA TORRADA S/ SAL ( 100gr )",
       "price": 12.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_torrada_s_sal_100gr_1_1_2d22ea9aae5caa5fd1b20e911d58a944.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-torrada-s-sal-100gr",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1248,7 +1248,7 @@
       "price": 39.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/oleo_de_linhaca_dourada_250ml_pazze_und_1271_1_f176e9abbfc30b600b565859fcea2b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/27-mercearia/oleo-de-linhaca-dourada-250ml-pazze-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1361,7 +1361,7 @@
     },
     {
       "id": 37,
-      "name": "AMENDOA LAMINADA",
+      "name": "AMENDOA LAMINADA ( 100gr )",
       "price": 14.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_laminada_100gr_37_1_0fcd7027691521bd2f1146b31a367f2b.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-laminada",
@@ -1379,7 +1379,7 @@
     },
     {
       "id": 39,
-      "name": "AMENDOA DEFUMADA",
+      "name": "AMENDOA DEFUMADA ( 100gr )",
       "price": 12.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_defumada_100gr_39_1_0e2f26b6d2989851420af306a9fac9f6.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-defumada",
@@ -2338,7 +2338,7 @@
     },
     {
       "id": 141,
-      "name": "UVA PASSA BRANCA",
+      "name": "UVA PASSA BRANCA ( 100g )",
       "price": 6.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/uva_passa_branca_100g_141_1_664c6757b7db5a42d5e3541777fc676a.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/uva-passa-branca-100g",
@@ -2366,7 +2366,7 @@
     {
       "id": 147,
       "name": "MIX DE FRUTAS",
-      "price": 13.5,
+      "price": 10.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_frutas_100g_147_1_3d6b1d7acebfcfc1654e8008c32a596e.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/mix-de-frutas-100g",
       "in_stock": true,
@@ -2707,7 +2707,7 @@
     },
     {
       "id": 367,
-      "name": "GOTA DE LICOR CEREJA",
+      "name": "GOTA DE LICOR CEREJA ( 100g )",
       "price": 22.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gota_de_licor_cereja_100g_367_1_3131ed6721e6f8c2fdf939680952596a.jpg",
       "url": "https://www.emporiopascoto.com.br/13-drageados/gota-de-licor-cereja-100g",
@@ -3093,7 +3093,7 @@
       "price": 39.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/oleo_de_linhaca_dourada_250ml_pazze_und_1271_1_f176e9abbfc30b600b565859fcea2b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/27-mercearia/oleo-de-linhaca-dourada-250ml-pazze-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
