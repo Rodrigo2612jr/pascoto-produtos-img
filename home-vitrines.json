@@ -1724,7 +1724,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS",
-      "price": 13.2,
+      "price": 10.56,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "in_stock": true,
@@ -1896,7 +1896,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS ( 100g )",
-      "price": 13.2,
+      "price": 10.56,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "available": true
@@ -1912,7 +1912,7 @@
     {
       "id": 147,
       "name": "MIX DE FRUTAS ( 100g )",
-      "price": 10.8,
+      "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_frutas_100g_147_1_3d6b1d7acebfcfc1654e8008c32a596e.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/mix-de-frutas-100g",
       "available": true
@@ -2366,7 +2366,7 @@
     {
       "id": 147,
       "name": "MIX DE FRUTAS",
-      "price": 10.8,
+      "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_frutas_100g_147_1_3d6b1d7acebfcfc1654e8008c32a596e.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/mix-de-frutas-100g",
       "in_stock": true,
@@ -2618,7 +2618,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS",
-      "price": 13.2,
+      "price": 10.56,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "in_stock": true,
