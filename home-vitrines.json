@@ -401,7 +401,7 @@
       "price": 30.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/carvao_funchal_4kg_und_1217_1_db5ec25954dfcc4d8358a5c7fcfc0cec.jpg",
       "url": "https://www.emporiopascoto.com.br/27-mercearia/carvao-funchal-4kg-und",
-      "in_stock": true,
+      "in_stock": false,
       "available": true,
       "_price_per_kg": 7.5
     },
@@ -414,6 +414,16 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 7.5
+    },
+    {
+      "id": 433,
+      "name": "FARINHA GROSSA MANDIOCA ( 100g )",
+      "price": 0.78,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_grossa_mandioca_100g_433_1_e10aef217b73a1c7cfa4033a4181f4fa.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-mandioca-grossa-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 7.8
     },
     {
       "id": 59,
@@ -626,6 +636,16 @@
       "_price_per_kg": 13.8
     },
     {
+      "id": 87,
+      "name": "FEIJAO BRANCO ( 100gr )",
+      "price": 1.49,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_branco_100gr_87_1_20cec7736fba542884fed7fd3db6f3d6.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-branco-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 14.9
+    },
+    {
       "id": 571,
       "name": "TEMPERO BAIANO SEM PIMENTA ( 100g )",
       "price": 1.5,
@@ -634,6 +654,16 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 15.0
+    },
+    {
+      "id": 455,
+      "name": "FARINHA DE CENTEIO ( 100g )",
+      "price": 1.58,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_centeio_100g_455_1_af2e20e4ebd4b92316323577363f6899.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-centeio-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 15.8
     },
     {
       "id": 1215,
@@ -651,6 +681,16 @@
       "price": 1.6,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 16.0
+    },
+    {
+      "id": 63,
+      "name": "LENTILHA ( 100gr )",
+      "price": 1.6,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/lentilha_100gr_63_1_be017137808bae9f4b02a6580a6f9ec6.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/lentilha-100gr",
       "in_stock": true,
       "available": true,
       "_price_per_kg": 16.0
@@ -714,6 +754,26 @@
       "in_stock": false,
       "available": true,
       "_price_per_kg": 19.0
+    },
+    {
+      "id": 785,
+      "name": "AMENDOIM S/ SAL S/PELE TORRADO ( 100g )",
+      "price": 1.95,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_s_sal_s_pele_torrado_100g_785_1_85b5edf1d3ae813d61822db6d839c1f7.jpg",
+      "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-s-sal-spele-torrado-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 19.5
+    },
+    {
+      "id": 787,
+      "name": "AMENDOIM C/ SAL S/PELE TORRADO ( 100g )",
+      "price": 1.95,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_c_sal_s_pele_torrado_100g_787_1_aa09704200d7956de6a71bb9079cf82e.jpg",
+      "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-c-sal-spele-torrado-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 19.5
     },
     {
       "id": 73,
@@ -2477,7 +2537,7 @@
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
