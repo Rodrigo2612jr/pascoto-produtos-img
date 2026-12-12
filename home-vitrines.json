@@ -234,8 +234,8 @@
     "atualizado_imagens": "2026-06-09 (imagens atuais da Tray)",
     "auto_sync": "github-actions",
     "precos_ok": "so itens sem preco/goji errado removidos; graneis preservados",
-    "itens": 383,
-    "indisponiveis": 5,
+    "itens": 389,
+    "indisponiveis": 3,
     "bestsellers_fonte": "relatorio Produtos mais vendidos do admin Tray, 01/04 a 30/09/2026, por quantidade (atualizado 03/09/2026)"
   },
   "weekly_offers": [
@@ -1784,7 +1784,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS",
-      "price": 10.56,
+      "price": 13.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "in_stock": true,
@@ -1919,7 +1919,7 @@
       "price": 1.95,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_c_sal_s_pele_torrado_100g_787_1_aa09704200d7956de6a71bb9079cf82e.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-c-sal-spele-torrado-100g",
-      "available": false
+      "available": true
     },
     {
       "id": 795,
@@ -1956,7 +1956,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS ( 100g )",
-      "price": 10.56,
+      "price": 13.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "available": true
@@ -2185,7 +2185,7 @@
       "price": 1.95,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_c_sal_s_pele_torrado_100g_787_1_aa09704200d7956de6a71bb9079cf82e.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-c-sal-spele-torrado-100g",
-      "available": false
+      "available": true
     },
     {
       "id": 785,
@@ -2678,7 +2678,7 @@
     {
       "id": 341,
       "name": "COCO CHIPS",
-      "price": 10.56,
+      "price": 13.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
       "in_stock": true,
