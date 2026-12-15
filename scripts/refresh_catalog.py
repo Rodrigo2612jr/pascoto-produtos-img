@@ -351,7 +351,8 @@ def main():
         raise SystemExit(1)
 
     # so entra em vitrine quem esta ATIVO e tem foto de verdade
-    products = [p for p in todos if p["available"] and p["image"]]
+    # (15/12) kit de empresa (categoria Confraternizacao de Empresas) so abre pelo link: fica fora de vitrine
+    products = [p for p in todos if p["available"] and p["image"] and not p["name"].lower().startswith("kit empresa")]
     fora = len(todos) - len(products)
     print(f"[2] {len(products)} elegiveis ({fora} fora: desativados ou sem foto)")
 

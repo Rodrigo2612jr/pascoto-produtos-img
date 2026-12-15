@@ -42,6 +42,8 @@ def catalogo():
 def linha(p):
     if str(p.get("available", "0")) != "1" or not p.get("id"):
         return None
+    if (p.get("name") or "").strip().lower().startswith("kit empresa"):  # (15/12) so abre pelo link, fora da lupa
+        return None
     imgs = p.get("ProductImage") or []
     if not imgs:
         return None
