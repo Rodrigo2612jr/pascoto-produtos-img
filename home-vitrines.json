@@ -681,7 +681,7 @@
       "price": 1.6,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
-      "in_stock": true,
+      "in_stock": false,
       "available": true,
       "_price_per_kg": 16.0
     },
@@ -1380,7 +1380,7 @@
       "price": 13.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_caju_c_sal_100gr_31_1_036e19aeb4a8183b1b2c44d159251018.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-caju-c-sal",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -1457,7 +1457,7 @@
     },
     {
       "id": 43,
-      "name": "AMENDOA TORRADA C/ SAL",
+      "name": "AMENDOA TORRADA C/ SAL ( 100gr )",
       "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_torrada_c_sal_100gr_43_1_56cc682a4e0d601558601433b57353d3.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-torrada-c-sal",
@@ -2501,7 +2501,7 @@
       "price": 8.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/figo_cristalizado_100g_163_1_b872a1023f16784e75dcb67e8b4d80e0.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/figo-cristalizado-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
