@@ -234,7 +234,7 @@
     "atualizado_imagens": "2026-06-09 (imagens atuais da Tray)",
     "auto_sync": "github-actions",
     "precos_ok": "so itens sem preco/goji errado removidos; graneis preservados",
-    "itens": 389,
+    "itens": 390,
     "indisponiveis": 3,
     "bestsellers_fonte": "relatorio Produtos mais vendidos do admin Tray, 01/04 a 30/09/2026, por quantidade (atualizado 03/09/2026)"
   },
@@ -1016,7 +1016,7 @@
     {
       "id": 23,
       "name": "CASTANHA DO PARA QUEBRADA",
-      "price": 13.5,
+      "price": 12.42,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_do_para_quebrada_100gr_23_1_080d7791fa9008e57f503cf20b4268f3.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-do-para-quebrada",
       "in_stock": true,
@@ -1360,7 +1360,7 @@
     {
       "id": 23,
       "name": "CASTANHA DO PARA QUEBRADA",
-      "price": 13.5,
+      "price": 12.42,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_do_para_quebrada_100gr_23_1_080d7791fa9008e57f503cf20b4268f3.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-do-para-quebrada",
       "in_stock": true,
@@ -1945,7 +1945,7 @@
       "price": 7.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/xerem_de_cast_caju_100gr_3_1_5a314dfe0374f59d92df8cf6c1268c91.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/xerem-de-cast-caju",
-      "available": false
+      "available": true
     },
     {
       "id": 347,
@@ -2530,7 +2530,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cranberry_inteiro_100g_167_1_42188fcd2cab14ea546ef910afe86371.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cranberry-inteiro-100g",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 169,
