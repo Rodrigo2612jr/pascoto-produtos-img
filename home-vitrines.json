@@ -1668,7 +1668,7 @@
       "price": 7.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/proteina_isolada_de_soja_90_100g_845_1_1d035e9d86022d48eb0719de2fcaeb29.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/proteina-isolada-de-soja-90-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -2555,7 +2555,7 @@
       "price": 6.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/ameixa_sem_caroco_100g_173_1_ae0d3230f1057bba1ecdd3189d31f012.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/ameixa-sem-caroco-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
