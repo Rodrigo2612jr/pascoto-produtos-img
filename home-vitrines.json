@@ -386,22 +386,12 @@
       "_price_per_kg": 3.96
     },
     {
-      "id": 135,
-      "name": "CEREJA EM CALDA SEM CABO LATA 1.8 KG",
-      "price": 9.6,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_sem_cabo_lata_1_8_kg_100g_135_1_ce9778e7959a070e62f1e8d4a24d68a1.png",
-      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-sem-cabo-lata-1-8-kg-100g",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 5.33
-    },
-    {
       "id": 1217,
       "name": "CARVAO FUNCHAL 4KG ( UND )",
       "price": 30.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/carvao_funchal_4kg_und_1217_1_db5ec25954dfcc4d8358a5c7fcfc0cec.jpg",
       "url": "https://www.emporiopascoto.com.br/27-mercearia/carvao-funchal-4kg-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true,
       "_price_per_kg": 7.5
     },
@@ -411,7 +401,7 @@
       "price": 15.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/carvao_funchal_2kg_und_1357_1_767b81b521570419a2045e7777a21922.jpg",
       "url": "https://www.emporiopascoto.com.br/27-mercearia/carvao-funchal-2kg-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true,
       "_price_per_kg": 7.5
     },
@@ -421,6 +411,16 @@
       "price": 0.78,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_grossa_mandioca_100g_433_1_e10aef217b73a1c7cfa4033a4181f4fa.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-mandioca-grossa-100g",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 7.8
+    },
+    {
+      "id": 435,
+      "name": "FARINHA FINA MANDIOCA ( 100g )",
+      "price": 0.78,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_fina_mandioca_100g_435_1_5c51b53793fce6255da4b38ce8f2d5d3.jpg",
+      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-mandioca-fina-100g",
       "in_stock": true,
       "available": true,
       "_price_per_kg": 7.8
@@ -494,6 +494,16 @@
       "in_stock": true,
       "available": true,
       "_price_per_kg": 10.9
+    },
+    {
+      "id": 71,
+      "name": "FEIJAO VERMELHO 500G ( UND )",
+      "price": 5.5,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/feijao_vermelho_500g_und_71_1_af37c55c94a24feb04b958925530fccd.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/feijao-vermelho-500g-und",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 11.0
     },
     {
       "id": 1015,
@@ -661,7 +671,7 @@
       "price": 1.58,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_centeio_100g_455_1_af2e20e4ebd4b92316323577363f6899.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-centeio-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true,
       "_price_per_kg": 15.8
     },
@@ -721,7 +731,7 @@
       "price": 1.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_amendoim_100g_783_1_49c0bdee20aaf06461d59bb676fbfca0.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/farinha-de-amendoim-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true,
       "_price_per_kg": 18.0
     },
@@ -1158,7 +1168,7 @@
     },
     {
       "id": 867,
-      "name": "GENGIBRE EM PO PURO",
+      "name": "GENGIBRE EM PO PURO ( 100g )",
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gengibre_em_po_puro_100g_867_1_9cf73d28add5afc587f50d9aa738f18b.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/gengibre-em-po-puro-100g",
@@ -1547,7 +1557,7 @@
     },
     {
       "id": 535,
-      "name": "LINHACA MARROM SEMENTE",
+      "name": "LINHACA MARROM SEMENTE ( 100g )",
       "price": 2.65,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/linhaca_marrom_semente_100g_535_1_9b1a8c55a16c97ae5cd1a3d57071a49e.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/linhaca-marrom-semente-100g",
@@ -1619,11 +1629,11 @@
     },
     {
       "id": 815,
-      "name": "GRANOLA ZERO WS",
+      "name": "GRANOLA ZERO WS ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/granola_zero_ws_100g_815_1_ef799695018330427ef84ee7ffd94227.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/granola-zero-ws-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1646,7 +1656,7 @@
     },
     {
       "id": 827,
-      "name": "GRANOLA WS",
+      "name": "GRANOLA WS ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/granola_ws_100g_827_1_e3b2b97303979960aa0b98f453e64c78.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/granola-ws-100g",
@@ -1664,11 +1674,11 @@
     },
     {
       "id": 845,
-      "name": "PROTEINA ISOLADA DE SOJA 90%",
+      "name": "PROTEINA ISOLADA DE SOJA 90% ( 100g )",
       "price": 7.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/proteina_isolada_de_soja_90_100g_845_1_1d035e9d86022d48eb0719de2fcaeb29.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/proteina-isolada-de-soja-90-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2362,7 +2372,7 @@
     },
     {
       "id": 133,
-      "name": "LIMAO EM TIRAS CRISTALIZADO",
+      "name": "LIMAO EM TIRAS CRISTALIZADO ( 100g )",
       "price": 16.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/limao_em_tiras_cristalizado_100g_133_1_7176189b2be0d76e0ebb67da55858bd5.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/limao-em-tiras-cristalizado-100g",
@@ -2371,7 +2381,7 @@
     },
     {
       "id": 135,
-      "name": "CEREJA EM CALDA SEM CABO LATA 1.8 KG",
+      "name": "CEREJA EM CALDA SEM CABO LATA 1.8 KG ( 100g )",
       "price": 9.6,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_sem_cabo_lata_1_8_kg_100g_135_1_ce9778e7959a070e62f1e8d4a24d68a1.png",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-sem-cabo-lata-1-8-kg-100g",
@@ -2380,7 +2390,7 @@
     },
     {
       "id": 137,
-      "name": "CEREJA EM CALDA COM CABO",
+      "name": "CEREJA EM CALDA COM CABO LATA COM 1.65KG ( 100g )",
       "price": 16.39,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_com_cabo_lata_com_1_65kg_100g_137_1_3e7c4efcfae7b8f89e5e60fe3eeb0096.png",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-com-cabo-lata-com-1-65kg-100g",
@@ -2393,7 +2403,7 @@
       "price": 3.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/uva_passa_preta_100g_139_1_adfa0bb6d5813904cd74af3be0600b3b.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/uva-passa-preta-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2479,7 +2489,7 @@
     },
     {
       "id": 159,
-      "name": "FRUTAS CRISTALIZADAS",
+      "name": "FRUTAS CRISTALIZADAS ( 100g )",
       "price": 2.35,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/frutas_cristalizadas_100g_159_1_4c091d24633062d8876ccb524aa2c655.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/frutas-cristalizadas-100g",
@@ -2506,7 +2516,7 @@
     },
     {
       "id": 165,
-      "name": "DAMASCO",
+      "name": "DAMASCO ( 100g )",
       "price": 13.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
@@ -2524,11 +2534,11 @@
     },
     {
       "id": 169,
-      "name": "BLUE BERRY",
+      "name": "BLUE BERRY ( 100g )",
       "price": 28.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/blue_berry_100g_169_1_7087020f8b8a60054f4a822084a403ab.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/blue-berry-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2555,7 +2565,7 @@
       "price": 6.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/ameixa_sem_caroco_100g_173_1_ae0d3230f1057bba1ecdd3189d31f012.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/ameixa-sem-caroco-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2848,11 +2858,11 @@
     },
     {
       "id": 815,
-      "name": "GRANOLA ZERO WS",
+      "name": "GRANOLA ZERO WS ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/granola_zero_ws_100g_815_1_ef799695018330427ef84ee7ffd94227.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/granola-zero-ws-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2870,7 +2880,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_9b6f656418a8d64ecd3cda283144d18b.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2902,7 +2912,7 @@
     },
     {
       "id": 827,
-      "name": "GRANOLA WS",
+      "name": "GRANOLA WS ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/granola_ws_100g_827_1_e3b2b97303979960aa0b98f453e64c78.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/granola-ws-100g",
@@ -3221,7 +3231,7 @@
     },
     {
       "id": 451,
-      "name": "FARINHA DE COCO BRANCA",
+      "name": "FARINHA DE COCO BRANCA ( 100g )",
       "price": 4.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_coco_branca_100g_451_1_1f675c6d3ca70620b45155d48610b72d.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-coco-branca-100g",
@@ -3329,7 +3339,7 @@
     },
     {
       "id": 535,
-      "name": "LINHACA MARROM SEMENTE",
+      "name": "LINHACA MARROM SEMENTE ( 100g )",
       "price": 2.65,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/linhaca_marrom_semente_100g_535_1_9b1a8c55a16c97ae5cd1a3d57071a49e.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/linhaca-marrom-semente-100g",
@@ -3410,7 +3420,7 @@
     },
     {
       "id": 867,
-      "name": "GENGIBRE EM PO PURO",
+      "name": "GENGIBRE EM PO PURO ( 100g )",
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gengibre_em_po_puro_100g_867_1_9cf73d28add5afc587f50d9aa738f18b.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/gengibre-em-po-puro-100g",
@@ -3529,11 +3539,11 @@
     },
     {
       "id": 815,
-      "name": "GRANOLA ZERO WS",
+      "name": "GRANOLA ZERO WS ( 100g )",
       "price": 5.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/granola_zero_ws_100g_815_1_ef799695018330427ef84ee7ffd94227.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/granola-zero-ws-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -3542,7 +3552,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_9b6f656418a8d64ecd3cda283144d18b.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     }
   ]
