@@ -1462,7 +1462,7 @@
       "price": 13.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_crua_100gr_41_1_8de66fc68aa174fec721d46d5acf54a9.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-crua",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -1491,15 +1491,6 @@
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-linhaca-dourada-100g",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 453,
-      "name": "FARINHA DE CHIA 100G ( UND )",
-      "price": 8.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_chia_200g_und_453_1_495c7b517ac217e7bf9d8c2842f4ae4b.png",
-      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-chia-200g-und",
-      "in_stock": true,
-      "available": false
     },
     {
       "id": 457,
@@ -1664,15 +1655,6 @@
       "available": true
     },
     {
-      "id": 839,
-      "name": "WHEY ISOLADO ( UND )",
-      "price": 198.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/whey_isolado_und_839_1_13a8532926b44a8a7f70dc95c2f03e48.jpg",
-      "url": "https://www.emporiopascoto.com.br/23-suplemetos/whey-isolado-und",
-      "in_stock": false,
-      "available": false
-    },
-    {
       "id": 845,
       "name": "PROTEINA ISOLADA DE SOJA 90% ( 100g )",
       "price": 7.8,
@@ -1711,15 +1693,6 @@
   ],
   "snacks_naturais": [
     {
-      "id": 1005,
-      "name": "CHIPS DE MORANGO 80G ( UND )",
-      "price": 48.5,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_morango_80g_und_1005_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-morango-80g-und",
-      "in_stock": true,
-      "available": false
-    },
-    {
       "id": 171,
       "name": "BANANA PASSA",
       "price": 7.5,
@@ -1727,15 +1700,6 @@
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/banana-passa-100g",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 327,
-      "name": "CHIPS DE JACA 50G ( UND )",
-      "price": 12.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/jaca_chips_50g_und_327_1_da2a40fa90f576713a6eb37807650c76.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/jaca-chips-50g-und",
-      "in_stock": true,
-      "available": false
     },
     {
       "id": 329,
@@ -1754,15 +1718,6 @@
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-vegetais-100g-und",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 333,
-      "name": "MIX BATATA DOCE 50G ( UND )",
-      "price": 7.5,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_batata_doce_50g_und_333_1_605954a1d76036f656ec4f34ce97562f.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/mix-batata-doce-50g-und",
-      "in_stock": true,
-      "available": false
     },
     {
       "id": 335,
@@ -1846,15 +1801,6 @@
       "available": true
     },
     {
-      "id": 353,
-      "name": "CHIPS MORANGO ( UND )",
-      "price": 600.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_morango_und_353_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-morango-und",
-      "in_stock": false,
-      "available": false
-    },
-    {
       "id": 355,
       "name": "CHIPS DE FRUTAS 100G ( UND )",
       "price": 19.99,
@@ -1862,15 +1808,6 @@
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-frutas-100g-und",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 357,
-      "name": "KIWI 100G ( UND )",
-      "price": 9.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/kiwi_100g_und_357_1_1f1fa975da4458ede765b409faeb14a0.png",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/kiwi-100g-und",
-      "in_stock": false,
-      "available": false
     },
     {
       "id": 507,
@@ -2344,15 +2281,6 @@
   ],
   "lanche_saudavel": [
     {
-      "id": 1005,
-      "name": "CHIPS DE MORANGO 80G ( UND )",
-      "price": 48.5,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_morango_80g_und_1005_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-morango-80g-und",
-      "in_stock": true,
-      "available": false
-    },
-    {
       "id": 129,
       "name": "MORANGO DESIDRATADO",
       "price": 12.0,
@@ -2381,7 +2309,7 @@
     },
     {
       "id": 135,
-      "name": "CEREJA EM CALDA SEM CABO LATA 1.8 KG ( 100g )",
+      "name": "CEREJA EM CALDA SEM CABO ( 100g )",
       "price": 9.6,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_sem_cabo_100g_135_1_0b45b47ebdd3b495353a2d4595611737.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-sem-cabo-lata-1-8-kg-100g",
@@ -2390,7 +2318,7 @@
     },
     {
       "id": 137,
-      "name": "CEREJA EM CALDA COM CABO LATA COM 1.65KG ( 100g )",
+      "name": "CEREJA EM CALDA COM CABO ( 100g )",
       "price": 16.39,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_com_cabo_100g_137_1_67434305105b439dcf90b78f8e878323.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-com-cabo-lata-com-1-65kg-100g",
@@ -2441,15 +2369,6 @@
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/mix-de-frutas-100g",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 149,
-      "name": "MACA DESIDRATADA DESCASCADAS EM RODELAS",
-      "price": 0.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/maca_desidratada_descascadas_em_rodelas_100g_149_1_98a1ee3458722015423802e520910407.jpg",
-      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/maca-desidratada-descascadas-em-rodelas-100g",
-      "in_stock": false,
-      "available": false
     },
     {
       "id": 151,
@@ -2524,15 +2443,6 @@
       "available": true
     },
     {
-      "id": 167,
-      "name": "CRANBERRY INTEIRO ( 100g )",
-      "price": 8.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cranberry_inteiro_100g_167_1_42188fcd2cab14ea546ef910afe86371.jpg",
-      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cranberry-inteiro-100g",
-      "in_stock": true,
-      "available": false
-    },
-    {
       "id": 169,
       "name": "BLUE BERRY ( 100g )",
       "price": 28.0,
@@ -2547,7 +2457,7 @@
       "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2623,15 +2533,6 @@
       "available": true
     },
     {
-      "id": 327,
-      "name": "CHIPS DE JACA 50G ( UND )",
-      "price": 12.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/jaca_chips_50g_und_327_1_da2a40fa90f576713a6eb37807650c76.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/jaca-chips-50g-und",
-      "in_stock": true,
-      "available": false
-    },
-    {
       "id": 329,
       "name": "CAJU CARAMELIZADA C/ MEL ( 100g )",
       "price": 8.0,
@@ -2648,15 +2549,6 @@
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-vegetais-100g-und",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 333,
-      "name": "MIX BATATA DOCE 50G ( UND )",
-      "price": 7.5,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_batata_doce_50g_und_333_1_605954a1d76036f656ec4f34ce97562f.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/mix-batata-doce-50g-und",
-      "in_stock": true,
-      "available": false
     },
     {
       "id": 335,
@@ -2740,15 +2632,6 @@
       "available": true
     },
     {
-      "id": 353,
-      "name": "CHIPS MORANGO ( UND )",
-      "price": 600.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_morango_und_353_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-morango-und",
-      "in_stock": false,
-      "available": false
-    },
-    {
       "id": 355,
       "name": "CHIPS DE FRUTAS 100G ( UND )",
       "price": 19.99,
@@ -2756,15 +2639,6 @@
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-frutas-100g-und",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 357,
-      "name": "KIWI 100G ( UND )",
-      "price": 9.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/kiwi_100g_und_357_1_1f1fa975da4458ede765b409faeb14a0.png",
-      "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/kiwi-100g-und",
-      "in_stock": false,
-      "available": false
     },
     {
       "id": 365,
@@ -2867,7 +2741,7 @@
     },
     {
       "id": 817,
-      "name": "FRUIT RINGS ( UND )",
+      "name": "FRUIT RINGS ( 100g )",
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/fruit_rings_und_817_1_7f513d4c6f377fbe32fb2433df559c11.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/fruit-rings-und",
@@ -3237,15 +3111,6 @@
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-coco-branca-100g",
       "in_stock": true,
       "available": true
-    },
-    {
-      "id": 453,
-      "name": "FARINHA DE CHIA 100G ( UND )",
-      "price": 8.0,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_chia_200g_und_453_1_495c7b517ac217e7bf9d8c2842f4ae4b.png",
-      "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-chia-200g-und",
-      "in_stock": true,
-      "available": false
     },
     {
       "id": 459,
