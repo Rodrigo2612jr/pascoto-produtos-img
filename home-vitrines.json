@@ -235,7 +235,7 @@
     "auto_sync": "github-actions",
     "precos_ok": "so itens sem preco/goji errado removidos; graneis preservados",
     "itens": 390,
-    "indisponiveis": 3,
+    "indisponiveis": 17,
     "bestsellers_fonte": "relatorio Produtos mais vendidos do admin Tray, 01/04 a 30/09/2026, por quantidade (atualizado 03/09/2026)"
   },
   "weekly_offers": [
@@ -278,7 +278,7 @@
       "name": "CHIPS DE VEGETAIS 100G",
       "price": 16.9,
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-vegetais-100g-und",
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_93f8bef7af8baf1fc27d74a92133eb24.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_712e5ede6741927e40c7f1ca5ff84810.jpg",
       "available": true
     },
     {
@@ -302,7 +302,7 @@
       "name": "CHIPS DE FRUTAS 100G",
       "price": 19.99,
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-frutas-100g-und",
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_8137843a4a0d4ca63a54190ed0f8f9d8.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_66efb959457a877c3f80ba8ed7317bfa.jpg",
       "available": true
     }
   ],
@@ -1499,7 +1499,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_chia_200g_und_453_1_495c7b517ac217e7bf9d8c2842f4ae4b.png",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-chia-200g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 457,
@@ -1670,7 +1670,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/whey_isolado_und_839_1_13a8532926b44a8a7f70dc95c2f03e48.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/whey-isolado-und",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 845,
@@ -1717,7 +1717,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_morango_80g_und_1005_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-morango-80g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 171,
@@ -1735,7 +1735,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/jaca_chips_50g_und_327_1_da2a40fa90f576713a6eb37807650c76.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/jaca-chips-50g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 329,
@@ -1750,7 +1750,7 @@
       "id": 331,
       "name": "CHIPS DE VEGETAIS 100G ( UND )",
       "price": 16.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_93f8bef7af8baf1fc27d74a92133eb24.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_712e5ede6741927e40c7f1ca5ff84810.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-vegetais-100g-und",
       "in_stock": true,
       "available": true
@@ -1762,7 +1762,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_batata_doce_50g_und_333_1_605954a1d76036f656ec4f34ce97562f.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/mix-batata-doce-50g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 335,
@@ -1852,13 +1852,13 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_morango_und_353_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-morango-und",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 355,
       "name": "CHIPS DE FRUTAS 100G ( UND )",
       "price": 19.99,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_8137843a4a0d4ca63a54190ed0f8f9d8.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_66efb959457a877c3f80ba8ed7317bfa.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-frutas-100g-und",
       "in_stock": true,
       "available": true
@@ -1870,7 +1870,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kiwi_100g_und_357_1_1f1fa975da4458ede765b409faeb14a0.png",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/kiwi-100g-und",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 507,
@@ -2350,7 +2350,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_morango_80g_und_1005_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-morango-80g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 129,
@@ -2383,7 +2383,7 @@
       "id": 135,
       "name": "CEREJA EM CALDA SEM CABO LATA 1.8 KG ( 100g )",
       "price": 9.6,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_sem_cabo_lata_1_8_kg_100g_135_1_ce9778e7959a070e62f1e8d4a24d68a1.png",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_sem_cabo_100g_135_1_0b45b47ebdd3b495353a2d4595611737.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-sem-cabo-lata-1-8-kg-100g",
       "in_stock": true,
       "available": true
@@ -2392,7 +2392,7 @@
       "id": 137,
       "name": "CEREJA EM CALDA COM CABO LATA COM 1.65KG ( 100g )",
       "price": 16.39,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_com_cabo_lata_com_1_65kg_100g_137_1_3e7c4efcfae7b8f89e5e60fe3eeb0096.png",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_com_cabo_100g_137_1_67434305105b439dcf90b78f8e878323.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-com-cabo-lata-com-1-65kg-100g",
       "in_stock": true,
       "available": true
@@ -2449,7 +2449,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/maca_desidratada_descascadas_em_rodelas_100g_149_1_98a1ee3458722015423802e520910407.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/maca-desidratada-descascadas-em-rodelas-100g",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 151,
@@ -2629,7 +2629,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/jaca_chips_50g_und_327_1_da2a40fa90f576713a6eb37807650c76.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/jaca-chips-50g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 329,
@@ -2644,7 +2644,7 @@
       "id": 331,
       "name": "CHIPS DE VEGETAIS 100G ( UND )",
       "price": 16.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_93f8bef7af8baf1fc27d74a92133eb24.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_vegetais_100g_und_331_1_712e5ede6741927e40c7f1ca5ff84810.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-vegetais-100g-und",
       "in_stock": true,
       "available": true
@@ -2656,7 +2656,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_batata_doce_50g_und_333_1_605954a1d76036f656ec4f34ce97562f.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/mix-batata-doce-50g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 335,
@@ -2746,13 +2746,13 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_morango_und_353_1_f1bebae274d311afc178b8d3ee3f537d.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-morango-und",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 355,
       "name": "CHIPS DE FRUTAS 100G ( UND )",
       "price": 19.99,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_8137843a4a0d4ca63a54190ed0f8f9d8.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/chips_de_frutas_100g_und_355_1_66efb959457a877c3f80ba8ed7317bfa.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/chips-de-frutas-100g-und",
       "in_stock": true,
       "available": true
@@ -2764,7 +2764,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/kiwi_100g_und_357_1_1f1fa975da4458ede765b409faeb14a0.png",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/kiwi-100g-und",
       "in_stock": false,
-      "available": true
+      "available": false
     },
     {
       "id": 365,
@@ -2868,7 +2868,7 @@
     {
       "id": 817,
       "name": "FRUIT RINGS ( UND )",
-      "price": 35.0,
+      "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/fruit_rings_und_817_1_7f513d4c6f377fbe32fb2433df559c11.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/fruit-rings-und",
       "in_stock": true,
@@ -2932,7 +2932,7 @@
       "id": 833,
       "name": "MIX ENERGETICO 250G ( UND )",
       "price": 29.9,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_energetico_250g_und_833_1_a294847640692a20f10723c8bfff3387.jpg",
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_energetico_250g_und_833_1_8a350f4be4ef9fa1f8c5c3541625aa69.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/mix-energetico-250g-und",
       "in_stock": false,
       "available": true
@@ -3245,7 +3245,7 @@
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_chia_200g_und_453_1_495c7b517ac217e7bf9d8c2842f4ae4b.png",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-chia-200g-und",
       "in_stock": true,
-      "available": true
+      "available": false
     },
     {
       "id": 459,
