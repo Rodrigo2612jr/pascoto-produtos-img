@@ -12,7 +12,7 @@
     },
     {
       "name": "DAMASCO ( 100g )",
-      "price": 13.9,
+      "price": 12.79,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
       "_cat_id": "9",
@@ -141,7 +141,7 @@
     },
     {
       "name": " MIX DE CASTANHAS ( 100gr )",
-      "price": 11.5,
+      "price": 12.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
       "_cat_id": "1",
@@ -1855,7 +1855,7 @@
     {
       "id": 17,
       "name": "MIX DE CASTANHAS ( 100gr )",
-      "price": 11.5,
+      "price": 12.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
       "available": true
@@ -1927,7 +1927,7 @@
     {
       "id": 165,
       "name": "DAMASCO ( 100g )",
-      "price": 13.9,
+      "price": 12.79,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
       "available": true
@@ -1951,7 +1951,7 @@
     {
       "id": 141,
       "name": "UVA PASSA BRANCA ( 100g )",
-      "price": 6.5,
+      "price": 7.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/uva_passa_branca_100g_141_1_664c6757b7db5a42d5e3541777fc676a.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/uva-passa-branca-100g",
       "available": true
@@ -2193,7 +2193,7 @@
     {
       "id": 165,
       "name": "DAMASCO ( 100g )",
-      "price": 13.9,
+      "price": 12.79,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
       "available": true
@@ -2337,7 +2337,7 @@
     {
       "id": 141,
       "name": "UVA PASSA BRANCA ( 100g )",
-      "price": 6.5,
+      "price": 7.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/uva_passa_branca_100g_141_1_664c6757b7db5a42d5e3541777fc676a.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/uva-passa-branca-100g",
       "in_stock": true,
@@ -2454,7 +2454,7 @@
     {
       "id": 17,
       "name": "MIX DE CASTANHAS",
-      "price": 11.5,
+      "price": 12.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
       "in_stock": true,
