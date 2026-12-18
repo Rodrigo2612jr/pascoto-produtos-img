@@ -1096,7 +1096,7 @@
     },
     {
       "id": 293,
-      "name": "EXTRATO DE PROPOLIS WAX GREEN 30ML ( UND )",
+      "name": "EXTRATO DE PROPOLIS WAX GREEN 60 30ML ( UND )",
       "price": 18.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/extrato_de_propolis_wax_green_30ml_und_293_1_1c2cf500ef031151d5112a8053d2b7d7.jpg",
       "url": "https://www.emporiopascoto.com.br/11-apicultura/extrato-de-propolis-wax-green-30ml-und",
@@ -1282,7 +1282,7 @@
       "price": 18.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_pecan_extra_100gr_11_1_cbfc565aed62ae67513d6ea9a37e576f.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-pecan-extra",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -1390,7 +1390,7 @@
       "price": 13.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_caju_c_sal_100gr_31_1_036e19aeb4a8183b1b2c44d159251018.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-caju-c-sal",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1462,7 +1462,7 @@
       "price": 13.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_crua_100gr_41_1_8de66fc68aa174fec721d46d5acf54a9.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-crua",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2436,7 +2436,7 @@
     {
       "id": 165,
       "name": "DAMASCO ( 100g )",
-      "price": 13.9,
+      "price": 12.79,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
       "in_stock": true,
