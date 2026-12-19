@@ -556,6 +556,16 @@
       "_price_per_kg": 12.0
     },
     {
+      "id": 47,
+      "name": "TRIGO EM GRAO ( 100gr )",
+      "price": 1.2,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/trigo_em_grao_100gr_47_1_1e885aaf9272775b7bb3d54653ccebf2.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/trigo-em-grao-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 12.0
+    },
+    {
       "id": 511,
       "name": "AVEIA LAMINADA ( 100g )",
       "price": 1.2,
@@ -1324,7 +1334,7 @@
     {
       "id": 13,
       "name": "NOZES INTEIRA ( 100gr )",
-      "price": 12.5,
+      "price": 11.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_inteira_100gr_13_1_9b8c4a5b0855b5a6304e05592886bff1.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-inteira",
       "in_stock": true,
@@ -2754,7 +2764,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_4b7b33ff564b3db95539e4056e474980.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -3417,7 +3427,7 @@
       "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sucrilho_s_acucar_100g_819_1_4b7b33ff564b3db95539e4056e474980.jpg",
       "url": "https://www.emporiopascoto.com.br/22-granolas-e-cereais/sucrilho-s-acucar-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     }
   ]
