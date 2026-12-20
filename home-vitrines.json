@@ -822,7 +822,7 @@
       "price": 25.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/guarana_ninho_verde_500mg_60cap_und_1057_1_2dd4e935d324199d7a1b9baee6e2a5f3.jpg",
       "url": "https://www.emporiopascoto.com.br/26-encapsulados/guarana-ninho-verde-500mg-60cap-und",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -1442,7 +1442,7 @@
     {
       "id": 37,
       "name": "AMENDOA LAMINADA ( 100gr )",
-      "price": 14.5,
+      "price": 14.21,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoa_laminada_100gr_37_1_0fcd7027691521bd2f1146b31a367f2b.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/amendoa-laminada",
       "in_stock": true,
@@ -2386,7 +2386,7 @@
       "price": 16.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/laranja_em_tiras_cristalizadas_100g_151_1_0ef1393db47cca789763f1db37f965cb.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/laranja-em-tiras-cristalizadas-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
@@ -2431,7 +2431,7 @@
       "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/figo_turco_seco_100g_161_1_1c8cdb1063a51d3d47437fc1d041d45d.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/figo-turco-seco-100g",
-      "in_stock": true,
+      "in_stock": false,
       "available": true
     },
     {
