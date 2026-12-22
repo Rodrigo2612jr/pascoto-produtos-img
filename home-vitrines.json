@@ -701,7 +701,7 @@
       "price": 1.6,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
-      "in_stock": false,
+      "in_stock": true,
       "available": true,
       "_price_per_kg": 16.0
     },
@@ -1589,7 +1589,7 @@
       "price": 24.99,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_integral_crocante_power_one_500g_und_769_1_821e7eb0d7c618ed1c83e622ef14a353.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-integral-crocante-power-one-500g-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1598,7 +1598,7 @@
       "price": 24.99,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_tradicional_integral_power_one_500g_und_771_1_78a54dde4e62575bca6ccccc744200b7.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-tradicional-integral-power-one-500g-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1607,7 +1607,7 @@
       "price": 38.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_integral_power_one_1_005kg_und_775_1_971df8a313693336544665520d815478.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-integral-power-one-1-005kg-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -1776,7 +1776,7 @@
     },
     {
       "id": 345,
-      "name": "CAJU CARAMELIZADA C/ GERGELIN",
+      "name": "CAJU CARAMELIZADA C/ GERGELIN ( 100g )",
       "price": 8.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/caju_caramelizada_c_gergelin_100g_345_1_b117c688e84ffb9c72e7361956ba6c5f.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/castanha-caramelizada-c-gergelin-100g",
@@ -2329,7 +2329,7 @@
     {
       "id": 137,
       "name": "CEREJA EM CALDA COM CABO ( 100g )",
-      "price": 16.39,
+      "price": 14.75,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cereja_em_calda_com_cabo_100g_137_1_67434305105b439dcf90b78f8e878323.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cereja-em-calda-com-cabo-lata-com-1-65kg-100g",
       "in_stock": true,
@@ -2386,7 +2386,7 @@
       "price": 16.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/laranja_em_tiras_cristalizadas_100g_151_1_0ef1393db47cca789763f1db37f965cb.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/laranja-em-tiras-cristalizadas-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2431,7 +2431,7 @@
       "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/figo_turco_seco_100g_161_1_1c8cdb1063a51d3d47437fc1d041d45d.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/figo-turco-seco-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2449,6 +2449,15 @@
       "price": 13.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
+      "in_stock": true,
+      "available": true
+    },
+    {
+      "id": 167,
+      "name": "CRANBERRY INTEIRO ( 100g )",
+      "price": 10.5,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/cranberry_inteiro_100g_167_1_42188fcd2cab14ea546ef910afe86371.jpg",
+      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/cranberry-inteiro-100g",
       "in_stock": true,
       "available": true
     },
@@ -2482,7 +2491,7 @@
     {
       "id": 173,
       "name": "AMEIXA SEM CAROCO ( 100g )",
-      "price": 6.5,
+      "price": 6.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/ameixa_sem_caroco_100g_173_1_ae0d3230f1057bba1ecdd3189d31f012.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/ameixa-sem-caroco-100g",
       "in_stock": true,
@@ -2607,7 +2616,7 @@
     },
     {
       "id": 345,
-      "name": "CAJU CARAMELIZADA C/ GERGELIN",
+      "name": "CAJU CARAMELIZADA C/ GERGELIN ( 100g )",
       "price": 8.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/caju_caramelizada_c_gergelin_100g_345_1_b117c688e84ffb9c72e7361956ba6c5f.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/castanha-caramelizada-c-gergelin-100g",
@@ -2652,7 +2661,7 @@
     },
     {
       "id": 365,
-      "name": "GOTA DE LICOR MORANGO",
+      "name": "GOTA DE LICOR MORANGO ( 100g )",
       "price": 22.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/gota_de_licor_morango_100g_365_1_7d10eda646a134c6d50a86e347390a9c.jpg",
       "url": "https://www.emporiopascoto.com.br/13-drageados/gota-de-licor-morango-100g",
@@ -3133,11 +3142,11 @@
     },
     {
       "id": 463,
-      "name": "FARINHA DE BANANA VERDE",
-      "price": 3.5,
+      "name": "FARINHA DE BANANA VERDE ( 100g )",
+      "price": 4.0,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/farinha_de_banana_verde_100g_463_1_d52d7593c5cd176c27c49f7ac019011e.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/farinha-de-banana-verde-100g",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -3373,7 +3382,7 @@
       "price": 24.99,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_integral_crocante_power_one_500g_und_769_1_821e7eb0d7c618ed1c83e622ef14a353.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-integral-crocante-power-one-500g-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -3382,7 +3391,7 @@
       "price": 24.99,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_tradicional_integral_power_one_500g_und_771_1_78a54dde4e62575bca6ccccc744200b7.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-tradicional-integral-power-one-500g-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -3391,7 +3400,7 @@
       "price": 38.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/pasta_de_amendoim_integral_power_one_1_005kg_und_775_1_971df8a313693336544665520d815478.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/pasta-de-amendoim-integral-power-one-1-005kg-und",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
