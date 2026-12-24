@@ -448,12 +448,12 @@
     {
       "id": 391,
       "name": "POLVILHO DOCE (FECULA MANDIOCA) ( 100g )",
-      "price": 0.89,
+      "price": 0.95,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/polvilho_doce_fecula_mandioca_100g_391_1_262b29f4b598750204fc1f2bf76415a9.jpg",
       "url": "https://www.emporiopascoto.com.br/15-farinaceos/polvilho-doce-fecula-mandioca-100g",
       "in_stock": true,
       "available": true,
-      "_price_per_kg": 8.9
+      "_price_per_kg": 9.5
     },
     {
       "id": 409,
@@ -1558,8 +1558,8 @@
     },
     {
       "id": 537,
-      "name": "LINHACA DOURADA SEMENTE",
-      "price": 2.45,
+      "name": "LINHACA DOURADA SEMENTE ( 100g )",
+      "price": 3.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/linhaca_dourada_semente_100g_537_1_486100281a0c89e19ad36a06ade3f82b.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/linhaca-dourada-semente-100g",
       "in_stock": true,
@@ -1749,7 +1749,7 @@
     },
     {
       "id": 341,
-      "name": "COCO CHIPS",
+      "name": "COCO CHIPS ( 100g )",
       "price": 13.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
@@ -2338,7 +2338,7 @@
     {
       "id": 141,
       "name": "UVA PASSA BRANCA ( 100g )",
-      "price": 7.5,
+      "price": 7.9,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/uva_passa_branca_100g_141_1_664c6757b7db5a42d5e3541777fc676a.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/uva-passa-branca-100g",
       "in_stock": true,
@@ -2467,7 +2467,7 @@
       "price": 12.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
@@ -2589,7 +2589,7 @@
     },
     {
       "id": 341,
-      "name": "COCO CHIPS",
+      "name": "COCO CHIPS ( 100g )",
       "price": 13.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/coco_chips_100g_341_1_df193b93c2ea47d5e7b5c79e1926216a.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/coco-chips-100g",
@@ -3187,7 +3187,7 @@
     },
     {
       "id": 493,
-      "name": "CHA DE CAVALINHA",
+      "name": "CAVALINHA CULTIVADA ( 100g )",
       "price": 9.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/cavalinha_cultivada_100g_493_1_44ff379370117e646db6fa4bc2589bf4.jpg",
       "url": "https://www.emporiopascoto.com.br/14-ervas/cavalinha-cultivada-100g",
@@ -3223,8 +3223,8 @@
     },
     {
       "id": 537,
-      "name": "LINHACA DOURADA SEMENTE",
-      "price": 2.45,
+      "name": "LINHACA DOURADA SEMENTE ( 100g )",
+      "price": 3.2,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/linhaca_dourada_semente_100g_537_1_486100281a0c89e19ad36a06ade3f82b.jpg",
       "url": "https://www.emporiopascoto.com.br/16-sementes/linhaca-dourada-semente-100g",
       "in_stock": true,
