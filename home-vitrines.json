@@ -698,7 +698,7 @@
     {
       "id": 51,
       "name": "SAGU ( 100gr )",
-      "price": 1.6,
+      "price": 1.75,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
       "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
       "in_stock": true,
@@ -1197,7 +1197,7 @@
     {
       "id": 891,
       "name": "ACAI EM PO",
-      "price": 12.0,
+      "price": 13.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/acai_em_po_100g_891_1_54e9ef291f7fe95fedde966e2dc500ff.jpg",
       "url": "https://www.emporiopascoto.com.br/23-suplemetos/acai-em-po-100g",
       "in_stock": true,
@@ -1280,7 +1280,7 @@
     {
       "id": 11,
       "name": "NOZES PECAN EXTRA",
-      "price": 18.5,
+      "price": 19.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_pecan_extra_100gr_11_1_cbfc565aed62ae67513d6ea9a37e576f.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-pecan-extra",
       "in_stock": false,
@@ -1723,7 +1723,7 @@
     {
       "id": 335,
       "name": "MILHO MOSTARDA E MEL ( 100g )",
-      "price": 6.5,
+      "price": 6.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/milho_mostarda_e_mel_100g_335_1_bff669268376c57392c5336290457e18.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/milho-mostarda-e-mel-100g",
       "in_stock": true,
@@ -1848,7 +1848,7 @@
     {
       "id": 11,
       "name": "NOZES PECAN EXTRA ( 100gr )",
-      "price": 18.5,
+      "price": 19.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_pecan_extra_100gr_11_1_cbfc565aed62ae67513d6ea9a37e576f.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-pecan-extra",
       "available": true
@@ -1872,7 +1872,7 @@
     {
       "id": 795,
       "name": "AMENDOIM JAPONES ( 100g )",
-      "price": 3.2,
+      "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_japones_100g_795_1_ef18938489b15026db540f4fbc341fe9.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-japones-100g",
       "available": true
@@ -2146,7 +2146,7 @@
     {
       "id": 795,
       "name": "AMENDOIM JAPONES ( 100g )",
-      "price": 3.2,
+      "price": 3.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/amendoim_japones_100g_795_1_ef18938489b15026db540f4fbc341fe9.jpg",
       "url": "https://www.emporiopascoto.com.br/24-amendoins-e-pastas/amendoim-japones-100g",
       "available": true
@@ -2250,7 +2250,7 @@
     {
       "id": 479,
       "name": "ERVA DOCE IMPORTADA ( 100g )",
-      "price": 6.8,
+      "price": 7.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/erva_doce_importada_100g_479_1_cff2c5b5ce21c3773085b2aa02077e0a.jpg",
       "url": "https://www.emporiopascoto.com.br/14-ervas/erva-doce-importada-100g",
       "available": true
@@ -2563,7 +2563,7 @@
     {
       "id": 335,
       "name": "MILHO MOSTARDA E MEL ( 100g )",
-      "price": 6.5,
+      "price": 6.8,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/milho_mostarda_e_mel_100g_335_1_bff669268376c57392c5336290457e18.jpg",
       "url": "https://www.emporiopascoto.com.br/12-chips-e-snacks/milho-mostarda-e-mel-100g",
       "in_stock": true,
