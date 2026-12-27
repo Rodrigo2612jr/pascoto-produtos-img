@@ -696,16 +696,6 @@
       "_price_per_kg": 15.83
     },
     {
-      "id": 51,
-      "name": "SAGU ( 100gr )",
-      "price": 1.75,
-      "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
-      "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
-      "in_stock": true,
-      "available": true,
-      "_price_per_kg": 16.0
-    },
-    {
       "id": 63,
       "name": "LENTILHA ( 100gr )",
       "price": 1.6,
@@ -724,6 +714,16 @@
       "in_stock": true,
       "available": true,
       "_price_per_kg": 16.5
+    },
+    {
+      "id": 51,
+      "name": "SAGU ( 100gr )",
+      "price": 1.75,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/sagu_100gr_51_1_5d76584c7ee746960b34fcaad21c8b3c.jpg",
+      "url": "https://www.emporiopascoto.com.br/7-graos/sagu-100gr",
+      "in_stock": true,
+      "available": true,
+      "_price_per_kg": 17.5
     },
     {
       "id": 781,
@@ -2284,7 +2284,7 @@
     {
       "id": 129,
       "name": "MORANGO DESIDRATADO",
-      "price": 12.0,
+      "price": 10.32,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/morango_desidratado_100g_129_1_3f65c16740de4414fcea8f3848899e2c.jpg",
       "url": "https://www.emporiopascoto.com.br/9-frutas-secas/morango-desidratado-100g",
       "in_stock": true,
@@ -2467,7 +2467,7 @@
       "price": 12.5,
       "image": "https://images.tcdn.com.br/img/img_prod/1491433/mix_de_castanhas_100gr_17_1_35d6210f387ea1376006863fdb6cd6da.jpg",
       "url": "https://www.emporiopascoto.com.br/5-castanhas/mix-de-castanhas",
-      "in_stock": false,
+      "in_stock": true,
       "available": true
     },
     {
