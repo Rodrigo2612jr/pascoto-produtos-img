@@ -24,13 +24,15 @@ PROMO = re.compile(r"semana do consumidor|\d+\s*%\s*(off|de desconto)", re.I)
 # Marca e "loja" (decisao 15/10/2026): post que cita Mercadao/banca nao vai pro site (legenda vira aria-label).
 FORA_DA_MARCA = re.compile(r"mercad[aã]o|mercado municipal|\bbancas?\b", re.I)
 
-# Post de Natal depois do dia 25 do mesmo ano fica fora do feed do site (28/12/2026).
-NATAL = re.compile(r"\bnatal\b|natalin", re.I)
+# Post de data que ja passou fica fora do feed do site (28/12/2026): (legenda, mes, ultimo dia) no ano do post.
+DATADO = [(re.compile(r"\bnatal\b|natalin", re.I), 12, 25), (re.compile(r"black\s*friday|\bblack\b", re.I), 11, 30)]
+# Legenda vira texto do site (aria-label e hover): alegacao que a Anvisa nao aceita em alimento nao entra.
+ALEGACAO = re.compile(r"\bsono\b|ins[oô]nia|ansiedade|colesterol|mem[oó]ria", re.I)
 
-def natal_passou(p, hoje=None):
+def data_passou(p, hoje=None):
     ano = (p.get("timestamp") or "")[:4]
-    if not ano.isdigit() or not NATAL.search(p.get("caption") or ""): return False
-    return (hoje or date.today()) > date(int(ano), 12, 25)
+    if not ano.isdigit(): return False
+    return any(rx.search(p.get("caption") or "") and (hoje or date.today()) > date(int(ano), m, d) for rx, m, d in DATADO)
 
 def leve(dados, lado=480):
     """Miniatura do feed: lado menor com 480 px, JPEG 78 (o card da home tem ate 200 px).
@@ -72,8 +74,10 @@ def main():
             print(f"  pulei {p.get('id')}: promocao datada na legenda"); continue
         if FORA_DA_MARCA.search(p.get("caption") or ""):
             print(f"  pulei {p.get('id')}: legenda cita Mercadao/banca"); continue
-        if natal_passou(p):
-            print(f"  pulei {p.get('id')}: post de Natal depois do Natal"); continue
+        if data_passou(p):
+            print(f"  pulei {p.get('id')}: post de Natal ou Black Friday que ja passou"); continue
+        if ALEGACAO.search(p.get("caption") or ""):
+            print(f"  pulei {p.get('id')}: legenda com alegacao de saude"); continue
         mt = p.get("media_type", "IMAGE")
         origem = (p.get("thumbnail_url") if mt == "VIDEO" else p.get("media_url")) or p.get("media_url") or ""
         if not origem:
@@ -114,7 +118,10 @@ if __name__ == "__main__":
         m = Image.open(io.BytesIO(leve(b.getvalue()))); assert m.size == (480, 853), m.size
         assert leve(b"nao e imagem") == b"nao e imagem"
         p = {"timestamp": "2026-12-21T16:42:50+0000", "caption": "classico natalino"}
-        assert natal_passou(p, date(2026, 12, 28)) and not natal_passou(p, date(2026, 12, 24))
-        assert not natal_passou({"timestamp": "2026-12-23T00:00:00+0000", "caption": "sua ceia"}, date(2026, 12, 28))
+        assert data_passou(p, date(2026, 12, 28)) and not data_passou(p, date(2026, 12, 24))
+        assert not data_passou({"timestamp": "2026-12-23T00:00:00+0000", "caption": "sua ceia"}, date(2026, 12, 28))
+        bf = {"timestamp": "2026-11-27T12:00:00+0000", "caption": "Hoje e o dia da Black Friday"}
+        assert data_passou(bf, date(2026, 12, 28)) and not data_passou(bf, date(2026, 11, 27))
+        assert ALEGACAO.search("regular o seu sono") and not ALEGACAO.search("sonho de valsa")
         print("ok teste"); sys.exit(0)
     main()
