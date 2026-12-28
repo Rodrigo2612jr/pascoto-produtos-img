@@ -3430,5 +3430,71 @@
       "in_stock": false,
       "available": true
     }
+  ],
+  "ano_novo": [
+    {
+      "name": "PISTACHE SEM CASCA CRU ( 100gr )",
+      "price": 39.0,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/pistache_sem_casca_cru_100gr_5_1_4859226d16a7b9608e6ba8da51a39f7f.jpg",
+      "url": "https://www.emporiopascoto.com.br/5-castanhas/pistache-sem-casca-cru",
+      "id": 5,
+      "available": true
+    },
+    {
+      "name": "AVELA C/ CHOC AO LEITE",
+      "price": 26.5,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/avela_c_choc_ao_leite_100g_371_1_a08f1267711ddb04c81aef123f47eefc.jpg",
+      "url": "https://www.emporiopascoto.com.br/13-drageados/avela-c-choc-ao-leite-100g",
+      "id": 371,
+      "available": true
+    },
+    {
+      "name": "CASTANHA DO PARA MEDIA ( 100gr )",
+      "price": 14.8,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_do_para_media_100gr_25_1_d6af2246afc58af638d92da195faee98.jpg",
+      "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-do-para-media",
+      "id": 25,
+      "available": true
+    },
+    {
+      "name": "DAMASCO ( 100g )",
+      "price": 13.9,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/damasco_100g_165_1_e74515eceed7fc7e5fd2525aa1bd9a0f.jpg",
+      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/damasco-100g",
+      "id": 165,
+      "available": true
+    },
+    {
+      "name": "NOZES INTEIRA ( 100gr )",
+      "price": 12.5,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/nozes_inteira_100gr_13_1_9b8c4a5b0855b5a6304e05592886bff1.jpg",
+      "url": "https://www.emporiopascoto.com.br/5-castanhas/nozes-inteira",
+      "id": 13,
+      "available": true
+    },
+    {
+      "name": "CASTANHA DE CAJU COM CHOCOLATE",
+      "price": 23.5,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_de_caju_com_chocolate_100g_495_1_7bda92fa375dd4be2cf3fcb6a574635f.jpg",
+      "url": "https://www.emporiopascoto.com.br/13-drageados/castanha-de-caju-com-chocolate-100g",
+      "id": 495,
+      "available": true
+    },
+    {
+      "name": "CASTANHA DE CAJU ASSADA",
+      "price": 14.9,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/castanha_de_caju_assada_100gr_33_1_8c737800b9da7229d459fb7a4c01b166.jpg",
+      "url": "https://www.emporiopascoto.com.br/5-castanhas/castanha-de-caju-assada",
+      "id": 33,
+      "available": true
+    },
+    {
+      "name": "TAMARA JUMBO ( 100g )",
+      "price": 11.9,
+      "image": "https://images.tcdn.com.br/img/img_prod/1491433/tamara_jumbo_100g_145_1_617f0920ecc811a6f83f8013fe3c66ad.jpg",
+      "url": "https://www.emporiopascoto.com.br/9-frutas-secas/tamara-jumbo-100g",
+      "id": 145,
+      "available": true
+    }
   ]
 }
