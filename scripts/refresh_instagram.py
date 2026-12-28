@@ -11,7 +11,8 @@ o cron falhava. Com a imagem hospedada aqui, o feed continua de pe.
 Uso:  python3 scripts/refresh_instagram.py
 Token: env IG_TOKEN (Actions) ou ../Tema Tray/_ig_token.txt (local)
 """
-import json, os, re, sys, urllib.request, urllib.error
+import io, json, os, re, sys, urllib.request, urllib.error
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,6 +23,27 @@ UA = {"User-Agent": "Mozilla/5.0"}
 PROMO = re.compile(r"semana do consumidor|\d+\s*%\s*(off|de desconto)", re.I)
 # Marca e "loja" (decisao 15/10/2026): post que cita Mercadao/banca nao vai pro site (legenda vira aria-label).
 FORA_DA_MARCA = re.compile(r"mercad[aã]o|mercado municipal|\bbancas?\b", re.I)
+
+# Post de Natal depois do dia 25 do mesmo ano fica fora do feed do site (28/12/2026).
+NATAL = re.compile(r"\bnatal\b|natalin", re.I)
+
+def natal_passou(p, hoje=None):
+    ano = (p.get("timestamp") or "")[:4]
+    if not ano.isdigit() or not NATAL.search(p.get("caption") or ""): return False
+    return (hoje or date.today()) > date(int(ano), 12, 25)
+
+def leve(dados, lado=480):
+    """Miniatura do feed: lado menor com 480 px, JPEG 78 (o card da home tem ate 200 px).
+    Sem Pillow ou com imagem estranha devolve o original: o feed nunca quebra por isso."""
+    try:
+        from PIL import Image
+        im = Image.open(io.BytesIO(dados)).convert("RGB")
+        k = lado / min(im.size)
+        if k < 1: im = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
+        b = io.BytesIO(); im.save(b, "JPEG", quality=78, optimize=True, progressive=True)
+        return b.getvalue() if len(b.getvalue()) < len(dados) else dados
+    except Exception as e:
+        print(f"  aviso: miniatura nao reduzida ({e})"); return dados
 
 def token():
     t = os.environ.get("IG_TOKEN")
@@ -50,13 +72,15 @@ def main():
             print(f"  pulei {p.get('id')}: promocao datada na legenda"); continue
         if FORA_DA_MARCA.search(p.get("caption") or ""):
             print(f"  pulei {p.get('id')}: legenda cita Mercadao/banca"); continue
+        if natal_passou(p):
+            print(f"  pulei {p.get('id')}: post de Natal depois do Natal"); continue
         mt = p.get("media_type", "IMAGE")
         origem = (p.get("thumbnail_url") if mt == "VIDEO" else p.get("media_url")) or p.get("media_url") or ""
         if not origem:
             print(f"  pulei {p.get('id')}: sem imagem"); continue
         nome = f"{p['id']}.jpg"
         try:
-            dados = get(origem)
+            dados = leve(get(origem))
         except Exception as e:
             print(f"  ERRO baixando {nome}: {e}"); continue
         (DEST / nome).write_bytes(dados)
@@ -84,4 +108,13 @@ def main():
     print(f"\nOK: {len(saida)} posts, imagens em ig/")
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["teste"]:
+        from PIL import Image
+        b = io.BytesIO(); Image.effect_noise((1080, 1920), 60).convert("RGB").save(b, "JPEG", quality=95)
+        m = Image.open(io.BytesIO(leve(b.getvalue()))); assert m.size == (480, 853), m.size
+        assert leve(b"nao e imagem") == b"nao e imagem"
+        p = {"timestamp": "2026-12-21T16:42:50+0000", "caption": "classico natalino"}
+        assert natal_passou(p, date(2026, 12, 28)) and not natal_passou(p, date(2026, 12, 24))
+        assert not natal_passou({"timestamp": "2026-12-23T00:00:00+0000", "caption": "sua ceia"}, date(2026, 12, 28))
+        print("ok teste"); sys.exit(0)
     main()
