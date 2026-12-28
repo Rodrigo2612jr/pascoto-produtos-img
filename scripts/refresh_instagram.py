@@ -27,6 +27,9 @@ FORA_DA_MARCA = re.compile(r"mercad[aã]o|mercado municipal|\bbancas?\b", re.I)
 # Post de data que ja passou fica fora do feed do site (28/12/2026): (legenda, mes, ultimo dia) no ano do post.
 DATADO = [(re.compile(r"\bnatal\b|natalin", re.I), 12, 25), (re.compile(r"black\s*friday|\bblack\b", re.I), 11, 30)]
 # Legenda vira texto do site (aria-label e hover): alegacao que a Anvisa nao aceita em alimento nao entra.
+# Posts que a legenda nao denuncia, mas a ARTE traz data vencida escrita (conferido a olho em 28/12/2026):
+# "Checklist de Natal" (18/12), "Frutas secas que nao podem faltar no seu Natal" (09/12) e "Black 50% OFF" (23/11).
+ESCONDER = {"18112243979328008", "17959602786293957", "18125082382943941"}
 ALEGACAO = re.compile(r"\bsono\b|ins[oô]nia|ansiedade|colesterol|mem[oó]ria", re.I)
 
 def data_passou(p, hoje=None):
@@ -74,6 +77,8 @@ def main():
             print(f"  pulei {p.get('id')}: promocao datada na legenda"); continue
         if FORA_DA_MARCA.search(p.get("caption") or ""):
             print(f"  pulei {p.get('id')}: legenda cita Mercadao/banca"); continue
+        if str(p.get("id")) in ESCONDER:
+            print(f"  pulei {p.get('id')}: arte com data vencida (lista ESCONDER)"); continue
         if data_passou(p):
             print(f"  pulei {p.get('id')}: post de Natal ou Black Friday que ja passou"); continue
         if ALEGACAO.search(p.get("caption") or ""):
