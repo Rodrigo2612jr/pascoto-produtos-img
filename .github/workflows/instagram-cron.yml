@@ -21,6 +21,10 @@ jobs:
         with:
           python-version: '3.12'
 
+      # Pillow reduz a miniatura (480 px, JPEG 78). Sem ele o script publica a foto original.
+      - name: Install Pillow
+        run: pip install --quiet pillow
+
       # O script baixa as miniaturas pra pasta ig/ e aponta o JSON pra ca.
       # As URLs do CDN do Instagram sao assinadas e expiram em poucos dias: guardar
       # a URL crua fazia o feed do site cair sempre que este cron falhava.
